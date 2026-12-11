@@ -1,8 +1,6 @@
 #
 <h1 align="center">Hi, I'm Geraldo Pereira de Morais Júnior</h1>
 
-- 👨‍🎓 I'm currently a  Computer Science undergraduate (8/8 semester) at [Una](https://una.br/).
-
 - 📫 How to reach me: **geraldo.pmj@gmail.com**
 
 - 👋 About me: Former [archaeologist](https://ufmg.academia.edu/Geraldopmj), changed career to [Data Scientist/GIS Dev](https://linkedin.com/in/geraldo-pmj)!
